@@ -89,9 +89,6 @@ new SplitText(".preloader-copy p", {
   charsClass: "char",
 });
 
-gsap.set(".hero-copy > *", { opacity: 0, y: 40 });
-gsap.set(".hero-img img", { opacity: 0, scale: 1.1 });
-
 const tl = gsap.timeline({ delay: 1 });
 
 tl.to(".char", {
@@ -135,40 +132,6 @@ tl.to(".preloader-overlay", {
 });
 
 tl.set(".preloader-overlay", { pointerEvents: "none" });
-
-tl.to(
-  ".hero-copy > *",
-  {
-    opacity: 1,
-    y: 0,
-    duration: 1,
-    ease: "power3.out",
-    stagger: 0.1,
-  },
-  "-=0.6",
-);
-
-tl.to(
-  ".hero-description .word",
-  {
-    y: "0%",
-    duration: 0.75,
-    stagger: 0.05,
-    ease: "power3.out",
-  },
-  "-=0.8",
-);
-
-tl.to(
-  ".hero-img img",
-  {
-    opacity: 1,
-    scale: 1,
-    duration: 1.2,
-    ease: "power3.out",
-  },
-  "-=0.6",
-);
 
 document.querySelectorAll(".split-track").forEach((track) => {
   const images = (track.dataset.images || "")
