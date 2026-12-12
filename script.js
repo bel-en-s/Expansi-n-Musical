@@ -139,17 +139,14 @@ document.querySelectorAll(".split-track").forEach((track) => {
     .map((s) => s.trim())
     .filter(Boolean);
   if (!images.length) return;
-  const repeats = 3;
   const fragment = document.createDocumentFragment();
-  for (let i = 0; i < repeats; i++) {
-    images.forEach((src) => {
-      const img = document.createElement("img");
-      img.src = src;
-      img.alt = "";
-      img.loading = "lazy";
-      fragment.appendChild(img);
-    });
-  }
+  images.forEach((src) => {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = "";
+    img.loading = "lazy";
+    fragment.appendChild(img);
+  });
   track.appendChild(fragment);
 });
 

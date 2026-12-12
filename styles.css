@@ -58,7 +58,7 @@ p {
 
 .hero-tagline {
   font-size: 1.2rem;
-    max-width: 50%;
+    max-width: 90%;
     line-height: 1.25;
 }
 
@@ -272,7 +272,7 @@ nav {
 }
 
 .hero-copy {
-  flex: 1;
+  flex: 0.7;
   padding: 4rem;
   display: flex;
   flex-direction: column;
@@ -296,7 +296,7 @@ nav {
 
 .hero-cta {
   text-decoration: none;
-
+  font-size: 1.25rem;
   font-weight: 500;
   line-height: 1;
   padding: 1rem 1rem;
@@ -314,20 +314,21 @@ nav {
 
   position: relative;
   overflow: hidden;
-  flex: 1;
+  flex: 1.3;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .hero-img {
-  padding: 0 100px 0 0;
+  width: 100%;
+  height: 100%;
 }
 
 .hero-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .grid-section-about {
@@ -396,7 +397,7 @@ nav {
 
 .grid-cards {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   margin-top: 1rem;
 }
@@ -410,7 +411,7 @@ nav {
 }
 
 .card-img {
-  aspect-ratio: 1;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
 }
 
@@ -423,13 +424,14 @@ nav {
 .card-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.5s ease;
 }
 
 .card-img-oval img {
   width: 100%;
-  height: 72%;
+  height: 100%;
+  object-fit: contain;
 }
 
 
@@ -440,21 +442,21 @@ nav {
 }
 
 .card-number {
-  font-size: 3rem;
+  font-size: 2rem;
   color: var(--base-200);
   letter-spacing: 0.05em;
   line-height: 1;
 }
 
 .card-title {
-  font-size: 1.4rem;
+  font-size: 2rem;
   font-weight: 400;
   line-height: 1.1;
-  text-decoration: underline;
+  /* text-decoration: underline; */
 }
 
 .card-subtitle {
-  font-size: 1rem;
+  font-size: 1.5rem;
   line-height: 1.3;
   font-style: italic;
 }
@@ -569,7 +571,7 @@ nav {
 }
 
 .service-header {
-  margin: 4rem 0;
+  margin-top: 3rem;
 }
 
 .service-number {
@@ -651,6 +653,11 @@ nav {
   display: block;
 }
 
+.formacion-track img {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 .split-single-img {
   position: sticky;
   top: 7rem;
@@ -664,6 +671,34 @@ nav {
 
 .split-compact {
   padding: 6rem 2rem 3rem;
+}
+
+.split-media-row {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: center;
+  align-self: stretch;
+}
+
+.split-media-row img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 50%;
+  height: auto;
+  object-fit: contain;
+}
+
+.desarrollo-track {
+  gap: 2.5rem;
+  padding: 2rem;
+  align-items: center;
+}
+
+.desarrollo-track img {
+  width: 82%;
+  max-width: 20rem;
+  margin: 0 auto;
 }
 
 .gallery-section {
@@ -688,7 +723,7 @@ nav {
 
 .photo-row-section {
   width: 100%;
-  padding: 2rem 2rem;
+  padding: 6rem 2rem;
   background-color: var(--base-100);
   color: var(--base-400);
 }
@@ -697,20 +732,20 @@ nav {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
-  align-items: start;
+  align-items: stretch;
 }
 
 .photo-col {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
+  align-items: stretch;
 }
 
 .photo-col img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  height: 100%;
   object-fit: cover;
-  padding: 50px;
   display: block;
 }
 
@@ -853,6 +888,10 @@ nav {
     padding: 4rem 1.5rem;
   }
 
+  .photo-row-section {
+    padding: 4rem 1.5rem;
+  }
+
   .gallery-track {
     display: flex;
     position: relative;
@@ -903,6 +942,22 @@ nav {
   }
 
   .photo-col img {
-    padding: 0;
+    height: auto;
+    aspect-ratio: 3 / 4;
   }
+}
+
+
+.recorridos-row {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.img-recorridos {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+  padding-top: 2rem;
+  display: block;
 }
