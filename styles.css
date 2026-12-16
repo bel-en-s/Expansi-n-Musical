@@ -653,6 +653,58 @@ nav {
   display: block;
 }
 
+.projects-section {
+  padding: 8rem 2rem 6rem;
+  background-color: var(--base-100);
+  color: var(--base-400);
+}
+
+.projects-intro {
+  max-width: 52rem;
+  margin-bottom: 3rem;
+}
+
+.projects-intro .service-title {
+  margin-bottom: 1.5rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  align-items: start;
+}
+
+.projects-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.projects-feature h2,
+.projects-feature p {
+  margin: 0;
+}
+
+.projects-feature h2 {
+  font-size: clamp(1.75rem, 3vw, 3rem);
+}
+
+.projects-grid > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.projects-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .formacion-track img {
   aspect-ratio: auto;
   object-fit: contain;
@@ -864,6 +916,15 @@ nav {
     grid-template-columns: 1fr;
     gap: 3rem;
     padding: 6rem 1.5rem 4rem;
+  }
+
+  .projects-section {
+    padding: 6rem 1.5rem 4rem;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
   }
 
   .split-text {
