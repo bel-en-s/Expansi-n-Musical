@@ -919,6 +919,12 @@ nav {
   letter-spacing: 0.02em;
 }
 
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
 .footer-mail:hover {
   color: var(--base-200);
 }
